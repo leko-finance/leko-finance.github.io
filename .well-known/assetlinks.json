@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "br.com.leko.finance",
+      "sha256_cert_fingerprints": [
+        "59:BD:90:59:1B:8A:AA:60:0A:DD:96:F1:B7:41:EA:C4:B8:A3:0E:01:4D:F8:AA:0B:B0:83:A8:D5:63:11:EB:5B"
+      ]
+    }
+  }
+]
