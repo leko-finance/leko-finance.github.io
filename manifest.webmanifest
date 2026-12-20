@@ -1,1 +1,23 @@
-{"name":"Leko Finance","short_name":"Leko Finance","description":"Controle pessoal de empréstimos","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#0e1513","theme_color":"#101816","orientation":"portrait","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
+{
+  "name": "Leko Finance",
+  "short_name": "Leko",
+  "description": "Controle pessoal de empréstimos",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1513",
+  "theme_color": "#101816",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
